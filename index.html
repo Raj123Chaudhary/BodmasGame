@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>BODMAS Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 flex items-center justify-center h-screen">
+    <div class="bg-white p-6 rounded-xl shadow-lg text-center w-96">
+      <h1 class="text-2xl font-bold mb-4">BODMAS Game 🎮</h1>
+
+      <p id="question" class="text-xl mb-4"></p>
+
+      <div id="options" class="space-y-2"></div>
+
+      <p id="result" class="mt-4 font-semibold"></p>
+
+      <p class="mt-4">Score: <span id="score">0</span></p>
+
+      <button
+        onclick="nextQuestion()"
+        class="mt-4 bg-blue-500 text-white px-4 py-2 rounded"
+      >
+        Next Question
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
